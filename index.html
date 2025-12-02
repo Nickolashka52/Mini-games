@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework_1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="top center">
+        <div>
+            <h1 class="top__title">Добро пожаловать <br> на мой сайт мини-игр</h1>
+            <p class="top__text">Тебе предстоит пройти несколько увлекательных игр.<br> Если готов, нажимай
+                <span>«Поехали!»</span> и
+                <span>приступай.</span>
+            </p>
+            <p class="top__text_mobile">Тебе предстоит пройти несколько увлекательных игр. Если готов, нажимай
+                <span>«Поехали!»</span> и
+                <span>приступай.</span>
+            </p>
+            <div class="top__button-box">
+                <a href="#games-discriptions" class="top__button">Поехали!</a>
+                <a href="#mini-games-mobile" class="top__button-mobile">Поехали!</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="running-strip__container">
+        <div class="running-strip">
+            <p class="running-strip__text">ВИКТОРИНА</p>
+            <img src="Images/star_in_the_running_line.svg" alt="звезда в бегущей строке">
+            <p class="running-strip__text">УГАДАЙ ЧИСЛО</p>
+            <img src="Images/star_in_the_running_line.svg" alt="звезда в бегущей строке">
+            <p class="running-strip__text">ПЕРЕВЕРНИ ТЕКСТ</p>
+            <img src="Images/star_in_the_running_line.svg" alt="звезда в бегущей строке">
+            <p class="running-strip__text">ПРОСТАЯ АРИФМЕТИКА</p>
+            <img src="Images/star_in_the_running_line.svg" alt="звезда в бегущей строке">
+            <p class="running-strip__text">КАМЕНЬ, НОЖНИЦЫ, БУМАГА</p>
+            <img src="Images/star_in_the_running_line.svg" alt="звезда в бегущей строке">
+            <p class="running-strip__text">ГЕНЕРАТОР СЛУЧАЙНЫХ ЦВЕТОВ</p>
+            <img src="Images/star_in_the_running_line.svg" alt="звезда в бегущей строке">
+        </div>
+    </div>
+
+    <div class="running-strip-mobile__container">
+        <div class="running-strip-mobile">
+            <p class="running-strip-mobile__text">ВИКТОРИНА</p>
+            <img src="Images/star_in_the_running_line_mobile.svg" alt="звезда в бегущей строке">
+            <p class="running-strip-mobile__text">УГАДАЙ ЧИСЛО</p>
+            <img src="Images/star_in_the_running_line_mobile.svg" alt="звезда в бегущей строке">
+            <p class="running-strip-mobile__text">ПЕРЕВЕРНИ ТЕКСТ</p>
+            <img src="Images/star_in_the_running_line_mobile.svg" alt="звезда в бегущей строке">
+            <p class="running-strip-mobile__text">ПРОСТАЯ АРИФМЕТИКА</p>
+            <img src="Images/star_in_the_running_line_mobile.svg" alt="звезда в бегущей строке">
+            <p class="running-strip-mobile__text">КАМЕНЬ, НОЖНИЦЫ, БУМАГА</p>
+            <img src="Images/star_in_the_running_line_mobile.svg" alt="звезда в бегущей строке">
+            <p class="running-strip-mobile__text">ГЕНЕРАТОР СЛУЧАЙНЫХ ЦВЕТОВ</p>
+            <img src="Images/star_in_the_running_line_mobile.svg" alt="звезда в бегущей строке">
+        </div>
+    </div>
+
+    <section class="games-discriptions center" id="games-discriptions">
+        <h1 class="games-discriptions__title">Об играх</h1>
+        <p class="games-discriptions__text">В моей коллекции представлено 6 игр на разные темы.<br>
+            Игры несложные — в них может поиграть каждый.<br>
+            Все игры доступны для пользования.</p>
+        <div class="games-discriptions__container">
+
+            <a href="#guess_the_number" class="smooth-scrolling">
+                <article class="game-card game-card_1">
+                    <img src="Images/guess_the_number.png" alt="Угадай число" class="game-card__img">
+                    <div class="game-card__content">
+                        <p class="game-card__number-game">Игра №1</p>
+                        <h2 class="game-card__title">Угадай число</h2>
+                    </div>
+                </article>
+            </a>
+
+            <a href="#simple_arithmetic" class="smooth-scrolling">
+                <article class="game-card">
+                    <img src="Images/simple_arithmetic.png" alt="Простая арифметика" class="game-card__img">
+                    <div class="game-card__content">
+                        <p class="game-card__number-game">Игра №2</p>
+                        <h2 class="game-card__title">Простая арифметика</h2>
+                    </div>
+                </article>
+            </a>
+
+            <a href="#turn_the_text_over" class="smooth-scrolling">
+                <article class="game-card game-card_3">
+                    <img src="Images/turn_the_text_over.png" alt="Переверни текст" class="game-card__img">
+                    <div class="game-card__content">
+                        <p class="game-card__number-game">Игра №3</p>
+                        <h2 class="game-card__title">Переверни текст</h2>
+                    </div>
+                </article>
+            </a>
+
+        </div>
+
+        <div class="games-discriptions__container games-discriptions__container_flexEnd">
+
+            <a href="#stone_scissors_paper" class="smooth-scrolling">
+                <article class="game-card">
+                    <img src="Images/stone_scissors_paper.png" alt="Камень, ножницы, бумага" class="game-card__img">
+                    <div class="game-card__content">
+                        <p class="game-card__number-game">Игра №4</p>
+                        <h2 class="game-card__title">Камень,<br> ножницы,<br> бумага</h2>
+                    </div>
+                </article>
+            </a>
+
+            <a href="#simple_quiz" class="smooth-scrolling">
+                <article class="game-card">
+                    <img src="Images/simple_quiz.png" alt="Простая викторина" class="game-card__img">
+                    <div class="game-card__content">
+                        <p class="game-card__number-game">Игра №5</p>
+                        <h2 class="game-card__title">Простая викторина</h2>
+                    </div>
+                </article>
+            </a>
+
+            <a href="#random_color_generator" class="smooth-scrolling">
+                <article class="game-card">
+                    <img src="Images/random_color_generator.png" alt="Генератор случайных цветов"
+                        class="game-card__img">
+                    <div class="game-card__content">
+                        <p class="game-card__number-game">Игра №6</p>
+                        <h2 class="game-card__title">Генератор случайных цветов</h2>
+                    </div>
+                </article>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="mini-games center">
+
+        <h1 class="mini-games__title">Мини-игры</h1>
+        <div class="mini-games__container">
+
+            <article class="game-card-mini-games" id="guess_the_number">
+                <div class="game-card-mini-games__info">
+                    <h2 class="game-card-mini-games__title">Угадай число</h2>
+                    <p class="game-card-mini-games__description">Попробуй угадать случайное <br> число от 1 до 100.</p>
+                    <button class="game-card-mini-games__button" onclick="guessTheNumber()">Играть!</button>
+                </div>
+                <img src="Images/guess_the_number_big.png" alt="Угадай число">
+            </article>
+
+            <article class="game-card-mini-games game-card-mini-games_honest" id="simple_arithmetic">
+                <img src="Images/simple_arithmetic_big.png" alt="Простая арифметика">
+                <div class="game-card-mini-games__info">
+                    <h2 class="game-card-mini-games__title">Простая арифметика</h2>
+                    <p class="game-card-mini-games__description">Попробуй решить простые арифметические задачи.</p>
+                    <button class="game-card-mini-games__button" onclick="simpleArithmetic()">Играть!</button>
+                </div>
+            </article>
+
+            <article class="game-card-mini-games" id="turn_the_text_over">
+                <div class="game-card-mini-games__info">
+                    <h2 class="game-card-mini-games__title">Переверни текст</h2>
+                    <p class="game-card-mini-games__description">Попробуй ввести текст, который <br> будет перевернут.
+                    </p>
+                    <button class="game-card-mini-games__button" onclick="turnTheTextOver()">Играть!</button>
+                </div>
+                <img src="Images/turn_the_text_over_big.png" alt="Переверни текст">
+            </article>
+
+            <article class="game-card-mini-games game-card-mini-games_honest" id="simple_quiz">
+                <img src="Images/simple_quiz_big.png" alt="Простая викторина">
+                <div class=" game-card-mini-games__info">
+                    <h2 class="game-card-mini-games__title">Простая викторина</h2>
+                    <p class="game-card-mini-games__description">Отвечай на вопросы викторины <br> с вариантами ответов.
+                    </p>
+                    <button class="game-card-mini-games__button" onclick="simpleQuiz()">Играть!</button>
+                </div>
+            </article>
+
+            <article class="game-card-mini-games" id="stone_scissors_paper">
+                <div class="game-card-mini-games__info">
+                    <h2 class="game-card-mini-games__title">Камень, ножницы, бумага</h2>
+                    <p class="game-card-mini-games__description">Сыграй в популярную игру <br> против компьютера.
+                    </p>
+                    <button class="game-card-mini-games__button" onclick="stoneScissorsPaper()">Играть!</button>
+                </div>
+                <img src="Images/stone_scissors_paper_big.png" alt="Камень, ножницы, бумага">
+            </article>
+
+            <article class="game-card-mini-games game-card-mini-games_honest" id="random_color_generator">
+                <img src="Images/random_color_generator_big.png" alt="Генератор случайных цветов">
+                <div class=" game-card-mini-games__info">
+                    <h2 class="game-card-mini-games__title">Генератор случайных цветов</h2>
+                    <p class="game-card-mini-games__description">Игра, в которой при клике на кнопку фон страницы
+                        меняется
+                        на случайный.
+                    </p>
+                    <button class="game-card-mini-games__button" onclick="randomColorGenerator()">Играть!</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="mini-games-mobile center-mobile" id="mini-games-mobile">
+        <h1 class="mini-games-mobile__title">Мини-игры</h1>
+        <div class="mini-games-mobile__container">
+
+            <article class="game-card-mini-games-mobile">
+                <img src="Images/guess_the_number_mobile.png" alt="Угадай число">
+                <div class="game-card-mini-games-mobile__info">
+                    <h2 class="game-card-mini-games-mobile__title">Угадай число</h2>
+                    <p class="game-card-mini-games-mobile__description">Попробуй угадать случайное число от 1 до 100.
+                    </p>
+                    <button class="game-card-mini-games-mobile__button" id="button-mobile-game1">Играть!
+                    </button>
+                </div>
+            </article>
+
+            <article class=" game-card-mini-games-mobile">
+                <img src="Images/simple_arithmetic_mobile.png" alt="Простая арифметика">
+                <div class="game-card-mini-games-mobile__info">
+                    <h2 class="game-card-mini-games-mobile__title">Простая арифметика</h2>
+                    <p class="game-card-mini-games-mobile__description">Попробуй решить простые
+                        арифметические задачи.
+                    </p>
+                    <button class="game-card-mini-games-mobile__button" id="button-mobile-game2">Играть!
+                    </button>
+                </div>
+            </article>
+
+            <article class="game-card-mini-games-mobile">
+                <img src="Images/turn_the_text_over_mobile.png" alt="Переверни текст">
+                <div class="game-card-mini-games-mobile__info">
+                    <h2 class="game-card-mini-games-mobile__title">Переверни текст</h2>
+                    <p class="game-card-mini-games-mobile__description">Попробуй ввести текст, который будет перевернут.
+                    </p>
+                    <button class="game-card-mini-games-mobile__button" id="button-mobile-game3">Играть!
+                    </button>
+                </div>
+            </article>
+
+            <article class="game-card-mini-games-mobile">
+                <img src="Images/simple_quiz_mobile.png" alt="Викторина">
+                <div class="game-card-mini-games-mobile__info">
+                    <h2 class="game-card-mini-games-mobile__title">Викторина</h2>
+                    <p class="game-card-mini-games-mobile__description">Отвечай на вопросы викторины с вариантами
+                        ответов.
+                    </p>
+                    <button class="game-card-mini-games-mobile__button" id="button-mobile-game4">Играть!
+                    </button>
+                </div>
+            </article>
+
+            <article class="game-card-mini-games-mobile">
+                <img src="Images/stone_scissors_paper_mobile.png" alt="Камень, ножницы, бумага">
+                <div class="game-card-mini-games-mobile__info">
+                    <h2 class="game-card-mini-games-mobile__title">Камень, ножницы, бумага</h2>
+                    <p class="game-card-mini-games-mobile__description">Сыграй в популярную игру против компьютера.
+                    </p>
+                    <button class="game-card-mini-games-mobile__button" id="button-mobile-game5">Играть!
+                    </button>
+                </div>
+            </article>
+
+            <article class="game-card-mini-games-mobile">
+                <img src="Images/random_color_generator_mobile.png" alt="Генератор случайных цветов">
+                <div class="game-card-mini-games-mobile__info">
+                    <h2 class="game-card-mini-games-mobile__title">Генератор случайных цветов</h2>
+                    <p class="game-card-mini-games-mobile__description">Игра, в которой при клике на кнопку фон страницы
+                        меняется на случайный.
+                    </p>
+                    <button class="game-card-mini-games-mobile__button" id="button-mobile-game6">Играть!
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="footer">
+        <h4 class="footer__text">Все права защищены.</h4>
+    </section>
+
+    <script src="scripts.js"></script>
+    <script src="hw-9.js"></script>
+</body>
+
+</html>
